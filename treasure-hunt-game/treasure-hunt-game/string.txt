@@ -1,0 +1,37 @@
+# use the following strings for input and print statements
+":~Enter the number of players (2-4) ~:"
+"\n:~Enter the map size (5-8) ~:"
+"Please enter a number between {} and {}"
+"Please enter a valid number"
+
+"\n=================================================="
+"Starting game with {} players on a {}x{} map"
+"==================================================\n"
+"Player#{}"
+
+"\nPlayers:"
+"\nGame Map:{}"
+"\nTreasures remaining: {}"
+
+"\n--------------------------------------------------"
+"{}'s turn. Current position: {}"
+":~Enter direction (up/down/left/right) or 'quit' to leave ~:"
+"--------------------------------------------------\n"
+
+"{} moved to {}"
+"{} found Treasure! Score: {}"
+"{} fell into the Trap! Score: {}"
+"Invalid move! {} stays at {}"
+"Position occupied by {}! {} stays at {}"
+"Invalid direction! Please try again."
+"{} has left the game!"
+"\n=================================================="
+"Game Over! All players have quit!"
+"=================================================="
+
+"\n=================================================="
+"Game Over! {} wins with score {}!"
+"=================================================="
+"\nThanks for playing Treasure Hunt! Goodbye!"
+
+

@@ -1,0 +1,329 @@
+WELCOME TO THE TREASURE HUNT!
+Ahoy, brave adventurers!
+Prepare yourself for an epic journey across 
+MAP OF LEGENDS where treasures glitter and 
+traps await the unwary!
+
+In this game:
+- T represents Treasure (25 points)
+- X represents Trap (-5 points)
+- P represents Player
+- . represents Empty space
+Collect treasures and avoid traps to win!
+
+:~Enter the number of players (2-4) ~:2
+
+:~Enter the map size (5-8) ~:4
+Please enter a number between 5 and 8
+
+:~Enter the map size (5-8) ~:5
+
+==================================================
+Starting game with 2 players on a 5x5 map
+==================================================
+
+
+Players:
+    Player#1:
+      Position: (1, 1)
+      Inventory: empty
+      Score: 0
+    Player#2:
+      Position: (1, 2)
+      Inventory: empty
+      Score: 0
+
+Game Map:
+    X X . . T
+    . P P T .
+    . X . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 5
+
+--------------------------------------------------
+Player#1's turn. Current position: (1, 1)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:rght
+--------------------------------------------------
+
+Invalid direction! Please try again.
+
+--------------------------------------------------
+Player#1's turn. Current position: (1, 1)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:right
+--------------------------------------------------
+
+Position occupied by Player#2! Player#1 stays at (1, 1)
+
+Players:
+    Player#1:
+      Position: (1, 1)
+      Inventory: empty
+      Score: 0
+    Player#2:
+      Position: (1, 2)
+      Inventory: empty
+      Score: 0
+
+Game Map:
+    X X . . T
+    . P P T .
+    . X . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 5
+
+--------------------------------------------------
+Player#2's turn. Current position: (1, 2)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:right
+--------------------------------------------------
+
+Player#2 found Treasure! Score: 25
+
+Players:
+    Player#1:
+      Position: (1, 1)
+      Inventory: empty
+      Score: 0
+    Player#2:
+      Position: (1, 3)
+      Inventory: 1 Treasure
+      Score: 25
+
+Game Map:
+    X X . . T
+    . P . P .
+    . X . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 4
+
+--------------------------------------------------
+Player#1's turn. Current position: (1, 1)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:down
+--------------------------------------------------
+
+Player#1 fell into the Trap! Score: -5
+
+Players:
+    Player#1:
+      Position: (2, 1)
+      Inventory: 1 Trap
+      Score: -5
+    Player#2:
+      Position: (1, 3)
+      Inventory: 1 Treasure
+      Score: 25
+
+Game Map:
+    X X . . T
+    . . . P .
+    . P . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 4
+
+--------------------------------------------------
+Player#2's turn. Current position: (1, 3)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:up
+--------------------------------------------------
+
+Player#2 moved to (0, 3)
+
+Players:
+    Player#1:
+      Position: (2, 1)
+      Inventory: 1 Trap
+      Score: -5
+    Player#2:
+      Position: (0, 3)
+      Inventory: 1 Treasure
+      Score: 25
+
+Game Map:
+    X X . P T
+    . . . . .
+    . P . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 4
+
+--------------------------------------------------
+Player#1's turn. Current position: (2, 1)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:left
+--------------------------------------------------
+
+Player#1 moved to (2, 0)
+
+Players:
+    Player#1:
+      Position: (2, 0)
+      Inventory: 1 Trap
+      Score: -5
+    Player#2:
+      Position: (0, 3)
+      Inventory: 1 Treasure
+      Score: 25
+
+Game Map:
+    X X . P T
+    . . . . .
+    P . . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 4
+
+--------------------------------------------------
+Player#2's turn. Current position: (0, 3)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:up
+--------------------------------------------------
+
+Invalid move! Player#2 stays at (0, 3)
+
+Players:
+    Player#1:
+      Position: (2, 0)
+      Inventory: 1 Trap
+      Score: -5
+    Player#2:
+      Position: (0, 3)
+      Inventory: 1 Treasure
+      Score: 25
+
+Game Map:
+    X X . P T
+    . . . . .
+    P . . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 4
+
+--------------------------------------------------
+Player#1's turn. Current position: (2, 0)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:quit
+--------------------------------------------------
+
+Player#1 has left the game!
+
+Players:
+    Player#2:
+      Position: (0, 3)
+      Inventory: 1 Treasure
+      Score: 25
+
+Game Map:
+    X X . P T
+    . . . . .
+    . . . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 4
+
+--------------------------------------------------
+Player#2's turn. Current position: (0, 3)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:right
+--------------------------------------------------
+
+Player#2 found Treasure! Score: 50
+
+Players:
+    Player#2:
+      Position: (0, 4)
+      Inventory: 2 Treasures
+      Score: 50
+
+Game Map:
+    X X . . P
+    . . . . .
+    . . . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 3
+
+--------------------------------------------------
+Player#2's turn. Current position: (0, 4)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:left
+--------------------------------------------------
+
+Player#2 moved to (0, 3)
+
+Players:
+    Player#2:
+      Position: (0, 3)
+      Inventory: 2 Treasures
+      Score: 50
+
+Game Map:
+    X X . P .
+    . . . . .
+    . . . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 3
+
+--------------------------------------------------
+Player#2's turn. Current position: (0, 3)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:left
+--------------------------------------------------
+
+Player#2 moved to (0, 2)
+
+Players:
+    Player#2:
+      Position: (0, 2)
+      Inventory: 2 Treasures
+      Score: 50
+
+Game Map:
+    X X P . .
+    . . . . .
+    . . . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 3
+
+--------------------------------------------------
+Player#2's turn. Current position: (0, 2)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:left
+--------------------------------------------------
+
+Player#2 fell into the Trap! Score: 45
+
+Players:
+    Player#2:
+      Position: (0, 1)
+      Inventory: 2 Treasures, 1 Trap
+      Score: 45
+
+Game Map:
+    X P . . .
+    . . . . .
+    . . . . .
+    . T T . T
+    . . . . .
+
+Treasures remaining: 3
+
+--------------------------------------------------
+Player#2's turn. Current position: (0, 1)
+:~Enter direction (up/down/left/right) or 'quit' to leave ~:quit
+--------------------------------------------------
+
+Player#2 has left the game!
+
+==================================================
+Game Over! All players have quit!
+==================================================
+
+Thanks for playing Treasure Hunt! Goodbye!

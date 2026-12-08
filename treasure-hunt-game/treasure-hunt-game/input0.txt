@@ -1,0 +1,16 @@
+2
+4
+5
+rght
+right
+right
+down
+up
+left
+up
+quit
+right
+left
+left
+left
+quit
