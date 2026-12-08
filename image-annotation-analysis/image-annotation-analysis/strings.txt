@@ -1,0 +1,28 @@
+
+'bbox_category_label'
+'cap_list'
+"JSON image"
+"category"
+
+"\n:~Enter a {} file name ~:"
+"File not found.  Try again."
+
+"\n:~ Enter Menu Choice ~:"
+"Incorrect choice.  Please try again."
+
+"\n:~Choose a category from the list above ~:"
+"Incorrect category choice."
+
+"\n:~Enter number of desired words ~:"
+"Error: input must be a positive integer"
+
+"\nCategories:"
+"\nCategories available:"
+"\nThe category '{}' appears in the following images:"
+"\nMax instances: the category '{}' appears {} times in images."
+"\nMax images: the category '{}' appears in {count} images."
+"\nTop {} words in captions:"
+"\n{'word':<14s}{'count':>6s}"
+"{:<14s}{:>6d}"
+"\nThank you for exploring the MSCOCO dataset. Have a great day!"
+

@@ -1,0 +1,89 @@
+============================================================
+                MSCOCO Image Data Explorer                  
+============================================================
+              .---------------------------.                 
+              |   [ ]      CAMERA     [ ] |                
+              |                           |                
+              |       +-----------+       |                
+              |       |  IMAGE    |       |                
+              |       | ANALYSIS  |       |                
+              |       +-----------+       |                
+              '---------------------------'                
+      Analyze objects and captions using JSON data         
+============================================================
+
+
+:~Enter a JSON image file name ~:small.json
+
+:~Enter a category file name ~:category_very_small.txt
+
+ Select from the menu:
+    c. display categories
+    f. find images by category
+    i. find max instances of categories
+    m. find max number of images of categories
+    w. display the top words in captions
+    h. Show menu
+    q. Quit
+
+
+:~ Enter Menu Choice ~:c
+
+Categories:
+bicycle, bottle, bowl, couch, cup, dog, microwave, oven, person, train, vase
+
+:~ Enter Menu Choice ~:f
+
+Categories available:
+bicycle, bottle, bowl, couch, cup, dog, microwave, oven, person, train, vase
+
+:~Choose a category from the list above ~:cup
+
+The category 'cup' appears in the following images:
+210012
+
+:~ Enter Menu Choice ~:f
+
+Categories available:
+bicycle, bottle, bowl, couch, cup, dog, microwave, oven, person, train, vase
+
+:~Choose a category from the list above ~:Dog
+
+The category 'dog' appears in the following images:
+161141, 210012, 504900
+
+:~ Enter Menu Choice ~:i
+
+Max instances: the category 'bottle' appears 6 times in images.
+
+:~ Enter Menu Choice ~:m
+
+Max images: the category 'dog' appears in 3 images.
+
+:~ Enter Menu Choice ~:h
+
+ Select from the menu:
+    c. display categories
+    f. find images by category
+    i. find max instances of categories
+    m. find max number of images of categories
+    w. display the top words in captions
+    h. Show menu
+    q. Quit
+
+
+:~ Enter Menu Choice ~:w
+
+:~Enter number of desired words ~:4
+
+Top 4 words in captions:
+
+word           count
+dog                7
+kitchen            5
+man                5
+woman              4
+
+:~ Enter Menu Choice ~:Q
+
+Thank you for exploring the MSCOCO dataset. Have a great day!

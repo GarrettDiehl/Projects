@@ -1,0 +1,107 @@
+============================================================
+                MSCOCO Image Data Explorer                  
+============================================================
+              .---------------------------.                 
+              |   [ ]      CAMERA     [ ] |                
+              |                           |                
+              |       +-----------+       |                
+              |       |  IMAGE    |       |                
+              |       | ANALYSIS  |       |                
+              |       +-----------+       |                
+              '---------------------------'                
+      Analyze objects and captions using JSON data         
+============================================================
+
+
+:~Enter a JSON image file name ~:abc
+File not found.  Try again.
+
+:~Enter a JSON image file name ~:small.json
+
+:~Enter a category file name ~:xyz.t
+File not found.  Try again.
+
+:~Enter a category file name ~:category.txt
+
+ Select from the menu:
+    c. display categories
+    f. find images by category
+    i. find max instances of categories
+    m. find max number of images of categories
+    w. display the top words in captions
+    h. Show menu
+    q. Quit
+
+
+:~ Enter Menu Choice ~:z
+Incorrect choice.  Please try again.
+
+ Select from the menu:
+    c. display categories
+    f. find images by category
+    i. find max instances of categories
+    m. find max number of images of categories
+    w. display the top words in captions
+    h. Show menu
+    q. Quit
+
+
+:~ Enter Menu Choice ~:C
+
+Categories:
+bicycle, bottle, bowl, couch, cup, dog, microwave, oven, person, train, vase
+
+:~ Enter Menu Choice ~:F
+
+Categories available:
+bicycle, bottle, bowl, couch, cup, dog, microwave, oven, person, train, vase
+
+:~Choose a category from the list above ~:tiger
+Incorrect category choice.
+
+:~Choose a category from the list above ~:car
+Incorrect category choice.
+
+:~Choose a category from the list above ~:microwave
+
+The category 'microwave' appears in the following images:
+210012
+
+:~ Enter Menu Choice ~:f
+
+Categories available:
+bicycle, bottle, bowl, couch, cup, dog, microwave, oven, person, train, vase
+
+:~Choose a category from the list above ~:person
+
+The category 'person' appears in the following images:
+210012, 504900
+
+:~ Enter Menu Choice ~:i
+
+Max instances: the category 'bottle' appears 6 times in images.
+
+:~ Enter Menu Choice ~:m
+
+Max images: the category 'dog' appears in 3 images.
+
+:~ Enter Menu Choice ~:w
+
+:~Enter number of desired words ~:9
+
+Top 9 words in captions:
+
+word           count
+dog                7
+kitchen            5
+man                5
+woman              4
+next               3
+bike               3
+lap                3
+standing           2
+against            2
+
+:~ Enter Menu Choice ~:q
+
+Thank you for exploring the MSCOCO dataset. Have a great day!

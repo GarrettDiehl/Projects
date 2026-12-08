@@ -1,0 +1,103 @@
+============================================================
+                MSCOCO Image Data Explorer                  
+============================================================
+              .---------------------------.                 
+              |   [ ]      CAMERA     [ ] |                
+              |                           |                
+              |       +-----------+       |                
+              |       |  IMAGE    |       |                
+              |       | ANALYSIS  |       |                
+              |       +-----------+       |                
+              '---------------------------'                
+      Analyze objects and captions using JSON data         
+============================================================
+
+
+:~Enter a JSON image file name ~:small_img2bbox.json
+
+:~Enter a category file name ~:category.txt
+
+ Select from the menu:
+    c. display categories
+    f. find images by category
+    i. find max instances of categories
+    m. find max number of images of categories
+    w. display the top words in captions
+    h. Show menu
+    q. Quit
+
+
+:~ Enter Menu Choice ~:c
+
+Categories:
+apple, backpack, bench, bicycle, bird, boat, book, bottle, bowl, bus, car, cat, cell, chair, clock, couch, cup, dining, dog, fire, frisbee, handbag, hot, knife, laptop, microwave, motorcycle, orange, oven, parking, person, potted, refrigerator, sink, spoon, sports, stop, suitcase, toilet, traffic, train, truck, umbrella, vase, wine
+
+:~ Enter Menu Choice ~:f
+
+Categories available:
+apple, backpack, bench, bicycle, bird, boat, book, bottle, bowl, bus, car, cat, cell, chair, clock, couch, cup, dining, dog, fire, frisbee, handbag, hot, knife, laptop, microwave, motorcycle, orange, oven, parking, person, potted, refrigerator, sink, spoon, sports, stop, suitcase, toilet, traffic, train, truck, umbrella, vase, wine
+
+:~Choose a category from the list above ~:cup
+
+The category 'cup' appears in the following images:
+57936, 158497, 200365, 209468, 210012, 427639, 558840, 560830
+
+:~ Enter Menu Choice ~:f
+
+Categories available:
+apple, backpack, bench, bicycle, bird, boat, book, bottle, bowl, bus, car, cat, cell, chair, clock, couch, cup, dining, dog, fire, frisbee, handbag, hot, knife, laptop, microwave, motorcycle, orange, oven, parking, person, potted, refrigerator, sink, spoon, sports, stop, suitcase, toilet, traffic, train, truck, umbrella, vase, wine
+
+:~Choose a category from the list above ~:dog
+
+The category 'dog' appears in the following images:
+74, 4678, 7125, 13882, 16164, 20671, 26654, 32054, 33405, 37017, 47263, 49097, 57703, 57936, 70815, 75283, 79966, 98194, 116061, 145544, 151988, 153692, 154589, 155997, 158497, 161141, 173350, 174871, 176474, 176697, 178939, 184771, 185156, 187349, 191280, 194306, 205350, 205573, 209468, 210012, 212545, 225919, 233660, 235126, 236954, 239985, 251716, 252203, 263146, 270744, 278435, 278550, 282134, 283119, 307993, 325969, 329011, 346071, 346965, 351840, 354537, 357542, 361022, 364010, 369190, 370210, 373193, 376608, 378163, 378561, 382406, 383780, 386165, 390348, 392659, 395230, 400728, 408307, 412764, 424378, 426342, 427639, 458424, 459566, 471175, 495357, 504900, 511463, 514915, 519838, 535483, 537955, 540449, 555669, 559950, 560830, 569729, 580255
+
+:~ Enter Menu Choice ~:i
+
+Max instances: the category 'person' appears 175 times in images.
+
+:~ Enter Menu Choice ~:m
+
+Max images: the category 'dog' appears in 98 images.
+
+:~ Enter Menu Choice ~:f
+
+Categories available:
+apple, backpack, bench, bicycle, bird, boat, book, bottle, bowl, bus, car, cat, cell, chair, clock, couch, cup, dining, dog, fire, frisbee, handbag, hot, knife, laptop, microwave, motorcycle, orange, oven, parking, person, potted, refrigerator, sink, spoon, sports, stop, suitcase, toilet, traffic, train, truck, umbrella, vase, wine
+
+:~Choose a category from the list above ~:chair
+
+The category 'chair' appears in the following images:
+178939, 191280, 386165, 412764, 560830
+
+:~ Enter Menu Choice ~:w
+
+:~Enter number of desired words ~:20
+
+Top 20 words in captions:
+
+word           count
+dog              336
+car               92
+man               91
+sitting           83
+dogs              83
+two               68
+woman             56
+bike              52
+black             45
+next              43
+small             40
+white             40
+motorcycle        35
+standing          35
+walking           34
+riding            34
+seat              32
+down              30
+back              30
+kitchen           29
+
+:~ Enter Menu Choice ~:q
+
+Thank you for exploring the MSCOCO dataset. Have a great day!
