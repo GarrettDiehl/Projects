@@ -1,0 +1,26 @@
+DROP TABLE IF EXISTS PastPasswords;
+DROP TABLE IF EXISTS accounts;
+
+
+CREATE TABLE IF NOT EXISTS accounts 
+    (
+        ID INTEGER PRIMARY KEY AUTOINCREMENT,
+        Username TEXT NOT NULL UNIQUE,
+        FirstName TEXT NOT NULL,
+		LastName TEXT NOT NULL,
+		Email TEXT NOT NULL UNIQUE,
+		CurrentPassword TEXT NOT NULL,
+        Salt TEXT NOT NULL
+
+	);
+
+CREATE TABLE IF NOT EXISTS PastPasswords
+(
+    HistoryID INTEGER PRIMARY KEY AUTOINCREMENT,
+    UserId INTEGER NOT NULL,
+    Password TEXT NOT NULL,
+
+    FOREIGN KEY (UserId) REFERENCES accounts(ID)
+);
+
+
