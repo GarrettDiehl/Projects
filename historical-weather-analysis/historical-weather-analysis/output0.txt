@@ -1,0 +1,89 @@
+This program will take in csv files with weather data and compare the sets.
+The data is available for high, low, and average temperatures,
+precipitation, and snow and snow depth.
+
+:~Enter cities names ~:lansing,anchorage
+
+Menu Options:
+  1. Highest value for a specific category for all cities
+  2. Lowest value for a specific category for all cities
+  3. Average value for a specific category for all cities
+  4. Modes for a specific category for all cities
+  5. Summary Statistics for a specific category for a specific city
+  H. Show menu
+  Q. Quit
+
+:~ Enter Menu Choice ~:1
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/2010
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2019
+
+:~Enter desired category ~:average temp
+
+	average temp:
+	Max for anchorage: 72.00
+	Max for lansing: 84.00
+
+:~ Enter Menu Choice ~:2
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/2010
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2019
+
+:~Enter desired category ~:Snow
+
+	snow:
+	Min for anchorage: 0.00
+	Min for lansing: 0.10
+
+:~ Enter Menu Choice ~:H
+
+Menu Options:
+  1. Highest value for a specific category for all cities
+  2. Lowest value for a specific category for all cities
+  3. Average value for a specific category for all cities
+  4. Modes for a specific category for all cities
+  5. Summary Statistics for a specific category for a specific city
+  H. Show menu
+  Q. Quit
+
+:~ Enter Menu Choice ~:2
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/2010
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2019
+
+:~Enter desired category ~:Average Temp
+
+	average temp:
+	Min for anchorage: -8.00
+	Min for lansing: -7.00
+
+:~ Enter Menu Choice ~:1
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/2010
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2019
+
+:~Enter desired category ~:snow
+
+	snow:
+	Max for anchorage: 10.30
+	Max for lansing: 9.50
+
+:~ Enter Menu Choice ~:3
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/2010
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2019
+
+:~Enter desired category ~:Snow
+
+	snow:
+	Average for anchorage: 1.47
+	Average for lansing: 1.22
+
+:~ Enter Menu Choice ~:Q
+
+Thank you using this program!

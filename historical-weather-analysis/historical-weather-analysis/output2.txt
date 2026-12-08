@@ -1,0 +1,83 @@
+This program will take in csv files with weather data and compare the sets.
+The data is available for high, low, and average temperatures,
+precipitation, and snow and snow depth.
+
+:~Enter cities names ~:anchorage80,boston,paris,chicago_small
+
+Error: File paris.csv is not found
+
+Menu Options:
+  1. Highest value for a specific category for all cities
+  2. Lowest value for a specific category for all cities
+  3. Average value for a specific category for all cities
+  4. Modes for a specific category for all cities
+  5. Summary Statistics for a specific category for a specific city
+  H. Show menu
+  Q. Quit
+
+:~ Enter Menu Choice ~:1
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/1900
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2025
+
+:~Enter desired category ~:snowdepth
+	snowdepth category is not found.
+
+:~Enter desired category ~:High Temp
+
+	high temp:
+	Max for anchorage80: 82.00
+	Max for boston: 103.00
+	Max for chicago_small: 43.00
+
+:~ Enter Menu Choice ~:2
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/1900
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2025
+
+:~Enter desired category ~:price
+	price category is not found.
+
+:~Enter desired category ~:Low Temp
+
+	low temp:
+	Min for anchorage80: -30.00
+	Min for boston: -14.00
+	Min for chicago_small: 20.00
+
+:~ Enter Menu Choice ~:3
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/1900
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2025
+
+:~Enter desired category ~:water
+	water category is not found.
+
+:~Enter desired category ~:rain
+	rain category is not found.
+
+:~Enter desired category ~:Snow
+
+	snow:
+	Average for anchorage80: 1.24
+	Average for boston: 1.87
+	Average for chicago_small: 0.20
+
+:~ Enter Menu Choice ~:z
+Error: enter a valid option
+
+Menu Options:
+  1. Highest value for a specific category for all cities
+  2. Lowest value for a specific category for all cities
+  3. Average value for a specific category for all cities
+  4. Modes for a specific category for all cities
+  5. Summary Statistics for a specific category for a specific city
+  H. Show menu
+  Q. Quit
+
+:~ Enter Menu Choice ~:Q
+
+Thank you using this program!

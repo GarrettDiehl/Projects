@@ -1,0 +1,43 @@
+
+
+"\n:~Enter cities names ~:"
+".csv"
+"\nError: File {} is not found"
+"Error: enter a valid option"
+"\nThank you using this program!"
+
+#option 1
+"\n\t{}:"
+"\tMax for {}: {}"
+
+#option 2
+"\n\t{}:"
+"\tMin for {}: {}"
+
+#option 3
+"\n\t{}:"
+"\tAverage for {}: {}"
+
+#option 4
+"\n\t{}:"
+", "
+"\tMost common repeated values for {} ({} occurrences): {}"
+"\t{} has no modes"
+
+#option 5
+"\n\t{}:"
+"\tMin: {} Max: {} Avg: {}"
+", "
+"\tMost common repeated values ({} occurrences): {}"
+"\tNo modes."
+"\n\t----------------\n\t{}:\n\t----------------"
+"\n\t----------------\n\t{} category is not found.\n\t----------------"
+
+#for all options
+"\n:~Enter a starting date (in mm/dd/yyyy format) ~:"
+"\n:~Enter an ending date (in mm/dd/yyyy format) ~:"
+"\n:~Enter desired category ~:"
+"\t{} category is not found."
+"\n:~Enter desired categories separated by comma ~:"
+"\n:~ Enter Menu Choice ~:"
+

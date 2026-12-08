@@ -1,0 +1,108 @@
+This program will take in csv files with weather data and compare the sets.
+The data is available for high, low, and average temperatures,
+precipitation, and snow and snow depth.
+
+:~Enter cities names ~:anchorage80,boston,paris,chicago_small
+
+Error: File paris.csv is not found
+
+Menu Options:
+  1. Highest value for a specific category for all cities
+  2. Lowest value for a specific category for all cities
+  3. Average value for a specific category for all cities
+  4. Modes for a specific category for all cities
+  5. Summary Statistics for a specific category for a specific city
+  H. Show menu
+  Q. Quit
+
+:~ Enter Menu Choice ~:4
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/1900
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2025
+
+:~Enter desired category ~:money
+	money category is not found.
+
+:~Enter desired category ~:High temp
+
+	high temp:
+	Most common repeated values for anchorage80 (192 occurrences): 58.00
+	Most common repeated values for boston (1183 occurrences): 72.00
+	chicago_small has no modes
+
+:~ Enter Menu Choice ~:5
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/1900
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2025
+
+:~Enter desired categories separated by comma ~:snow,Price,Precipitation,hiGh temp
+
+	----------------
+	snow:
+	----------------
+
+	anchorage80:
+	Min: 0.00 Max: 11.80 Avg: 1.24
+	Most common repeated values (61 occurrences): 0.10
+
+	boston:
+	Min: 0.00 Max: 23.60 Avg: 1.87
+	Most common repeated values (258 occurrences): 0.10
+
+	chicago_small:
+	Min: 0.10 Max: 0.30 Avg: 0.20
+	No modes.
+
+	----------------
+	price category is not found.
+	----------------
+
+	----------------
+	precipitation:
+	----------------
+
+	anchorage80:
+	Min: 0.00 Max: 2.71 Avg: 0.05
+	Most common repeated values (2780 occurrences): 0.00
+
+	boston:
+	Min: 0.00 Max: 7.06 Avg: 0.33
+	Most common repeated values (1948 occurrences): 0.00
+
+	chicago_small:
+	Min: 0.00 Max: 0.02 Avg: 0.01
+	Most common repeated values (4 occurrences): 0.00
+
+	----------------
+	high temp:
+	----------------
+
+	anchorage80:
+	Min: -19.00 Max: 82.00 Avg: 43.71
+	Most common repeated values (192 occurrences): 58.00
+
+	boston:
+	Min: 6.00 Max: 103.00 Avg: 59.32
+	Most common repeated values (1183 occurrences): 72.00
+
+	chicago_small:
+	Min: 29.00 Max: 43.00 Avg: 35.25
+	No modes.
+
+:~ Enter Menu Choice ~:X
+Error: enter a valid option
+
+Menu Options:
+  1. Highest value for a specific category for all cities
+  2. Lowest value for a specific category for all cities
+  3. Average value for a specific category for all cities
+  4. Modes for a specific category for all cities
+  5. Summary Statistics for a specific category for a specific city
+  H. Show menu
+  Q. Quit
+
+:~ Enter Menu Choice ~:Q
+
+Thank you using this program!

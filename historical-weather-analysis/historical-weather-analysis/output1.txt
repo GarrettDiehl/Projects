@@ -1,0 +1,86 @@
+This program will take in csv files with weather data and compare the sets.
+The data is available for high, low, and average temperatures,
+precipitation, and snow and snow depth.
+
+:~Enter cities names ~:lansing,anchorage
+
+Menu Options:
+  1. Highest value for a specific category for all cities
+  2. Lowest value for a specific category for all cities
+  3. Average value for a specific category for all cities
+  4. Modes for a specific category for all cities
+  5. Summary Statistics for a specific category for a specific city
+  H. Show menu
+  Q. Quit
+
+:~ Enter Menu Choice ~:3
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/2010
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2019
+
+:~Enter desired category ~:precipitation
+
+	precipitation:
+	Average for anchorage: 0.15
+	Average for lansing: 0.26
+
+:~ Enter Menu Choice ~:4
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:01/01/2010
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:01/01/2019
+
+:~Enter desired category ~:avERaGe temp
+
+	average temp:
+	Most common repeated values for anchorage (131 occurrences): 56.00
+	Most common repeated values for lansing (112 occurrences): 66.00, 70.00
+
+:~ Enter Menu Choice ~:5
+
+:~Enter a starting date (in mm/dd/yyyy format) ~:03/01/2000
+
+:~Enter an ending date (in mm/dd/yyyy format) ~:04/01/2020
+
+:~Enter desired categories separated by comma ~:low temp,Snow,hiGh temp
+
+	----------------
+	low temp:
+	----------------
+
+	anchorage:
+	Min: -24.00 Max: 63.00 Avg: 31.84
+	Most common repeated values (463 occurrences): 50.00
+
+	lansing:
+	Min: -18.00 Max: 78.00 Avg: 39.21
+	Most common repeated values (299 occurrences): 54.00
+
+	----------------
+	snow:
+	----------------
+
+	anchorage:
+	Min: 0.00 Max: 22.00 Avg: 1.57
+	Most common repeated values (110 occurrences): 0.10
+
+	lansing:
+	Min: 0.00 Max: 14.50 Avg: 1.13
+	Most common repeated values (94 occurrences): 0.10
+
+	----------------
+	high temp:
+	----------------
+
+	anchorage:
+	Min: -9.00 Max: 90.00 Avg: 44.78
+	Most common repeated values (386 occurrences): 60.00
+
+	lansing:
+	Min: 1.00 Max: 103.00 Avg: 57.91
+	Most common repeated values (363 occurrences): 80.00
+
+:~ Enter Menu Choice ~:Q
+
+Thank you using this program!
