@@ -1,15 +1,13 @@
 # Chinook Database API
 
-A Flask API that queries the Chinook SQLite sample database using SQL joins, filtering and aggregate queries.
+Flask application backed by the Chinook SQLite sample database. Demonstrates artist retrieval, customer and invoice joins, and employee-level customer aggregation through GET endpoints.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, Flask, SQLite, SQL joins and aggregation.
 
-Install Flask with `python -m pip install flask`.
+## Source files
 
-```sh
-python -m flask --app app0 run
-```
+- [Main implementation](app0.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

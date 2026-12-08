@@ -1,13 +1,13 @@
-# Card Class Exercises
+# Card and Deck Classes
 
-Object-oriented card and deck exercises covering shuffling and dealing; the second game script is unfinished.
+Object-oriented playing-card exercises using Card and Deck classes, including shuffling, dealing, card values and face-up status.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, classes, randomization.
 
-```sh
-python lab09a.py
-```
+## Source files
+
+- [Main implementation](lab09a.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

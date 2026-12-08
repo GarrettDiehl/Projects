@@ -1,5 +1,14 @@
-# Workforce Analysis
+# Energy Workforce Analysis
 
-CSV processing, state comparisons and industry counts.
+Reads energy workforce CSV data to calculate totals, identify the largest states and count industries.
 
-Source code upload pending. Functionality has not been verified.
+## Technologies and concepts
+
+Python, CSV, aggregation, sorting.
+
+## Source files
+
+- [Main implementation](lab06-workforce-analysis/lab06.py)
+- [Project directory](lab06-workforce-analysis/)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

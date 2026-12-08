@@ -1,17 +1,13 @@
 # User Authentication API
 
-A Flask and SQLite account-management API with registration, login, password validation, salted hashing, signed tokens and account viewing and updating.
+Flask and SQLite REST API for account creation, login, profile viewing and updates. Implements salted password hashing, password-history checks, password validation and HMAC-signed JWTs.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, Flask, SQLite, SQL, hashlib, HMAC.
 
-Install Flask with `python -m pip install flask`.
+## Source files
 
-Generate a local signing key: `python -c "import secrets; print(secrets.token_hex(32))" > key.txt`. Never commit this file.
+- [Main implementation](app.py)
 
-```sh
-python -m flask --app app run
-```
+This repository contains the source as uploaded; execution and test results have not been independently verified.

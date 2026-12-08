@@ -1,6 +1,13 @@
-# Project 3 (Incomplete Archive)
+# Project 3 — Incomplete Archive
 
-An incomplete coursework snapshot containing a duplicate of the social media API, an empty SQL schema and reference/test files for a later assignment. Not a working standalone project.
+This folder contains an identical copy of the Social Media API application and an empty project3.sql file; it does not contain a separate completed implementation.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
+
+Python, Flask, SQLite.
+
+## Source files
+
+- [Main implementation](app.py)
+
+This is an incomplete archive, not a standalone application.

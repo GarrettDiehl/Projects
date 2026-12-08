@@ -1,6 +1,13 @@
-# Function Testing Exercises
+# Function Practice
 
-Practice materials and tests for rotation, digit counting, float checking and leap years; the main lab file is empty.
+Practice functions that convert hours into minutes and seconds. The separate lab04.py file is empty.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
+
+Python, functions, arithmetic.
+
+## Source files
+
+- [Main implementation](example.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

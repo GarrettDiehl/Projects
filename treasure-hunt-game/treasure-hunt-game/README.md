@@ -1,13 +1,13 @@
 # Treasure Hunt Game
 
-A multiplayer grid-based game with turn-based movement, treasures, traps and scoring, using Player, Map and Item classes.
+Object-oriented multiplayer grid game with player movement, randomized item placement, item collection, player status and winner detection.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, object-oriented programming, game-state management.
 
-```sh
-python proj07.py
-```
+## Source files
+
+- [Main implementation](proj07.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

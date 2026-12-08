@@ -1,17 +1,13 @@
 # Social Media API
 
-A Flask and SQLite backend with account authentication, post creation and viewing, following, likes, search and deletion endpoints.
+Flask and SQLite backend for account registration and authentication, post creation and retrieval, following users, and liking posts. Uses relational queries and signed tokens to control access.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, Flask, SQLite, SQL, authentication.
 
-Install Flask with `python -m pip install flask`.
+## Source files
 
-Generate a local signing key: `python -c "import secrets; print(secrets.token_hex(32))" > key.txt`. Never commit this file.
+- [Main implementation](app.py)
 
-```sh
-python -m flask --app app run
-```
+This repository contains the source as uploaded; execution and test results have not been independently verified.

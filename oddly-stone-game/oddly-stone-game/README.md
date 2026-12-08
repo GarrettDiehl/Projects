@@ -1,13 +1,13 @@
 # Oddly Stone Game
 
-A two-player command-line strategy game where players remove stones from two piles and aim to finish with an odd total.
+Interactive two-player stone-removal game featuring two piles, validated player choices and replay support.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, loops, conditional logic, input validation.
 
-```sh
-python proj02.py
-```
+## Source files
+
+- [Main implementation](proj02.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

@@ -1,13 +1,13 @@
 # Historical Weather Analysis
 
-A menu-driven CSV analysis program for comparing historical temperatures, precipitation and snowfall across cities and date ranges, including extrema, averages and modes.
+Analyzes historical weather CSV files for multiple cities and user-selected date ranges, calculating highs, lows, averages, modes and summary statistics.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, CSV, datetime, descriptive statistics.
 
-```sh
-python proj05.py
-```
+## Source files
+
+- [Main implementation](proj05.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

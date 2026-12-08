@@ -1,13 +1,13 @@
 # DNA Sequence Alignment
 
-An interactive DNA alignment exercise using string manipulation, alignment editing and sequence comparison.
+Interactive command-line program for comparing and manually aligning two DNA strings through insertion and deletion of alignment gaps.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, string processing, interactive input.
 
-```sh
-python proj03.py
-```
+## Source files
+
+- [Main implementation](proj03.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

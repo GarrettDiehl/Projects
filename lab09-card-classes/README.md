@@ -1,5 +1,14 @@
-# Card Classes
+# Card and Deck Classes
 
-Object-oriented card and deck exercises involving shuffling and dealing.
+Object-oriented playing-card exercises using Card and Deck classes, including shuffling, dealing, card values and face-up status.
 
-Source code upload pending. Functionality has not been verified.
+## Technologies and concepts
+
+Python, classes, randomization.
+
+## Source files
+
+- [Main implementation](lab09-card-classes/lab09a.py)
+- [Project directory](lab09-card-classes/)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

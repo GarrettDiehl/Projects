@@ -1,13 +1,13 @@
 # Image Annotation Analysis
 
-A Python tool for exploring MSCOCO-style JSON image annotations, category frequencies, image searches and word counts.
+Processes JSON image annotations and category mappings to find images by category, calculate category frequencies and analyze word counts. Includes HTML-generation utilities.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, JSON, dictionaries, sorting, HTML.
 
-```sh
-python proj06.py
-```
+## Source files
+
+- [Main implementation](proj06.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

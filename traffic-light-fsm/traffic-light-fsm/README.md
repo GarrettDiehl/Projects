@@ -1,13 +1,13 @@
-# Traffic Light FSM
+# Traffic Light Finite-State Machine
 
-A finite-state traffic light simulation that processes pedestrian button and timer events.
+Python simulation of a traffic signal controller using event-driven state transitions, timers and pedestrian requests.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+State-machine logic, input validation and simulation.
 
-```sh
-python proj04.py
-```
+## Source files
+
+- [Main implementation](proj04.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

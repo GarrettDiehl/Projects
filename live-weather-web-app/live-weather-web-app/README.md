@@ -1,15 +1,13 @@
 # Live Weather Web App
 
-A Flask web application that retrieves current weather from OpenWeatherMap and displays conditions, temperature and feels-like temperature in HTML templates.
+Flask web application that accepts city names, retrieves current conditions using the OpenWeatherMap API, and renders weather information in HTML templates. Includes CSS, environment-based configuration and Waitress serving.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, Flask, requests, HTML, CSS, dotenv.
 
-Install dependencies with `python -m pip install -r requirements.txt` and create a local `.env` containing `API_KEY=your_openweathermap_key`.
+## Source files
 
-```sh
-python server.py
-```
+- [Main implementation](server.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

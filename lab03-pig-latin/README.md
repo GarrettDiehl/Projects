@@ -1,5 +1,14 @@
 # Pig Latin
 
-Python string slicing, loops and Pig Latin conversion.
+Command-line word transformation exercises using strings and loops.
 
-Source code upload pending. Functionality has not been verified.
+## Technologies and concepts
+
+Python, string manipulation.
+
+## Source files
+
+- [Main implementation](lab03-pig-latin/lab03.py)
+- [Project directory](lab03-pig-latin/)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

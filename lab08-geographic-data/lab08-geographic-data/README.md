@@ -1,13 +1,13 @@
 # Geographic Data Mapping
 
-Nested dictionary exercises linking continents, countries and cities; one lab script is empty.
+Builds and displays nested geographic mappings from continent and city data files. The secondary lab08b.py file is empty.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, nested dictionaries, file I/O.
 
-```sh
-python lab08a.py
-```
+## Source files
+
+- [Main implementation](lab08a.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

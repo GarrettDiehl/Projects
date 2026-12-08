@@ -1,6 +1,13 @@
-# File Processing Exercises
+# File Processing
 
-File input, exception handling and score-data parsing exercises; the main script is unfinished.
+Introductory text-file processing exercise with filename input and accompanying sample data. The implementation is partial.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
+
+Python, file I/O.
+
+## Source files
+
+- [Main implementation](lab05.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

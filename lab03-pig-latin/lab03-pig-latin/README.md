@@ -1,13 +1,13 @@
-# Pig Latin and String Processing
+# Pig Latin
 
-Python exercises covering loops, string slicing and Pig Latin conversion.
+Command-line word transformation exercises using strings and loops.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, string manipulation.
 
-```sh
-python lab03.py
-```
+## Source files
+
+- [Main implementation](lab03.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

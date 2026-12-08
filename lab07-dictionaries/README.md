@@ -1,5 +1,14 @@
 # Dictionary and Text Analysis
 
-Word frequency analysis and score aggregation.
+Builds word-frequency dictionaries from documents and aggregates scores from text files.
 
-Source code upload pending. Functionality has not been verified.
+## Technologies and concepts
+
+Python, dictionaries, text processing.
+
+## Source files
+
+- [Main implementation](lab07-dictionaries/lab07a.py)
+- [Project directory](lab07-dictionaries/)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.

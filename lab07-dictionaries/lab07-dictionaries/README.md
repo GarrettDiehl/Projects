@@ -1,13 +1,13 @@
 # Dictionary and Text Analysis
 
-Dictionary-based word-frequency analysis and score aggregation across text files.
+Builds word-frequency dictionaries from documents and aggregates scores from text files.
 
-## Status
-Academic/practice source snapshot. Not tested or represented as production-ready. Some supplied data or helper modules may be course-provided.
+## Technologies and concepts
 
-## Run locally
-From this directory, using Python 3:
+Python, dictionaries, text processing.
 
-```sh
-python lab07a.py
-```
+## Source files
+
+- [Main implementation](lab07a.py)
+
+This repository contains the source as uploaded; execution and test results have not been independently verified.
