@@ -1,0 +1,78 @@
+============================================
+    PROJECT HELIX: DNA ALIGNMENT
+============================================
+    Optimizing DNA Storage & Transmission
+    Accelerating Bioinformatics Research
+
+    A--T   C--G   G--C   T--A   A--T   G--C
+    |      |      |      |      |      |
+    T--A   G--C   C--G   A--T   T--A   C--G
+============================================
+
+Please choose one of the options below:
+  A. DNA Sequence Alignment
+  H. Display the menu of options.
+  X. Exit.
+
+:~Enter option ~:a
+
+:~Input String 1 ~:aaatttccc
+:~Input String 2 ~:aatttcccc
+
+:~What do you want to do:
+  a (add indel)
+  d (delete indel)
+  s (score)
+  q (quit) ~:s
+
+Matches: 7 Mismatches: 2
+String 1: aaAttTccc
+String 2: aaTttCccc
+
+:~What do you want to do:
+  a (add indel)
+  d (delete indel)
+  s (score)
+  q (quit) ~:a
+
+:~Work on which string (1 or 2) ~:2
+:~Before what index ~:2
+
+:~What do you want to do:
+  a (add indel)
+  d (delete indel)
+  s (score)
+  q (quit) ~:s
+
+Matches: 8 Mismatches: 2
+String 1: aaAtttccc-
+String 2: aa-tttcccC
+
+:~What do you want to do:
+  a (add indel)
+  d (delete indel)
+  s (score)
+  q (quit) ~:D
+
+:~Work on which string (1 or 2) ~:2
+:~Delete what  ~:2
+
+:~What do you want to do:
+  a (add indel)
+  d (delete indel)
+  s (score)
+  q (quit) ~:s
+
+Matches: 7 Mismatches: 2
+String 1: aaAttTccc
+String 2: aaTttCccc
+
+:~What do you want to do:
+  a (add indel)
+  d (delete indel)
+  s (score)
+  q (quit) ~:q
+
+:~Enter option ~:X
+Exiting program...
+Beware of computational biologist they screw genes and protein!

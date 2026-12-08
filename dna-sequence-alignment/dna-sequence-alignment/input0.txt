@@ -1,0 +1,197 @@
+################################################################################
+#
+# Computer Project 03
+#
+# This program is a DNA sequence alignment tool.
+# The user can input two DNA strings made of real dna characters.
+# Then a menu lets the user choose an action.
+# Users can add indels to either DNA string.
+# Users can also delete existing indels from a string.
+# The program compares the two DNA strings character by character.
+# Matching dna is counted as matches and saved in output.
+# Mismatches and indels are counted.
+# The score option displays total matches and mismatches.
+# The program continues until the user chooses to quit.
+#
+################################################################################
+
+
+BANNER = (
+    "============================================\n"
+    "    PROJECT HELIX: DNA ALIGNMENT\n"
+    "============================================\n"
+    "    Optimizing DNA Storage & Transmission\n"
+    "    Accelerating Bioinformatics Research\n"
+    "\n"
+    "    A--T   C--G   G--C   T--A   A--T   G--C\n"
+    "    |      |      |      |      |      |\n"
+    "    T--A   G--C   C--G   A--T   T--A   C--G\n"
+    "============================================"
+)
+
+
+MENU = (
+    "\nPlease choose one of the options below:\n"
+    "  A. DNA Sequence Alignment\n"
+    "  H. Display the menu of options.\n"
+    "  X. Exit."
+    )
+print(BANNER)
+print(MENU)
+menuinput = input("\n:~Enter option ~:").upper()
+DNA_LETTERS = "ATCGatcg"
+
+ACTION = (
+    "\n:~What do you want to do:\n"
+    "  a (add indel)\n"
+    "  d (delete indel)\n"
+    "  s (score)\n"
+    "  q (quit) ~:"
+)
+
+while menuinput != "X":
+    if menuinput == "A":
+        valid = False
+        while not valid:
+            StrandA = input("\n:~Input String 1 ~:")
+            if StrandA == "":
+                print("Invalid characters in the DNA sequence")
+            else:
+                valid = True
+                for ch in StrandA:
+                    if ch not in DNA_LETTERS:
+                        print("Invalid characters in the DNA sequence")
+                        valid = False
+                        break
+        valid = False
+        while not valid:
+            StrandB = input(":~Input String 2 ~:")
+            if StrandB == "":
+                print("Invalid characters in the DNA sequence")
+            else:
+                valid = True
+                for ch in StrandB:
+                    if ch not in DNA_LETTERS:
+                        print("Invalid characters in the DNA sequence")
+                        valid = False
+                        break
+        print(ACTION)
+        actioninput = input().upper()
+        while actioninput != "Q":
+
+            if actioninput == "A":
+                choice = input("\n:~Work on which string (1 or 2) ~:")
+                if choice == "1":
+                    dna = StrandA
+                elif choice == "2":
+                    dna = StrandB
+                else:
+                    print("Invalid option. Please try again")
+                    actioninput = input().upper()
+
+                index = int(input(":~Before what Index ~:"))
+                if index <0 or index >= len(dna):
+                    print("Insert index out of range")
+                    actioninput = input("Input:").upper()
+
+                dna = dna[:index] +"-"+ dna[index:]
+                if choice =="1":
+                    StrandA =dna
+                else:
+                    StrandB = dna
+            elif actioninput == "D":
+                choice = input(":~Work on which string (1 or 2) ~:")
+                if choice == "1":
+                    dna = StrandA
+                elif choice == "2":
+                    dna = StrandB
+                else:
+                    print("Invalid option. Please try again")
+                    actioninput = input("Input:").upper()
+                index = int(input(":~Delete what ~:"))
+                if index <0 or index >= len(dna):
+                    print("Delete index out of range")
+                if dna[index] != "-":
+                    print("Not an indel")
+
+                dna = dna[:index] + dna[index + 1:]
+                if choice =="1":
+                    StrandA =dna
+                else:
+                    StrandB = dna
+
+            elif actioninput == "S":
+                matches = 0
+                mismatches = 0
+                stringcounta = ("")
+                stringcountb = ""
+                maxlength = max(len(StrandA), len(StrandB))
+                for i in range(maxlength):
+                    cnumber = StrandA[i] if i < len(StrandA) else "-"
+                    cnumber2 = StrandB[i] if i < len(StrandB) else "-"
+                    if cnumber == "-" or cnumber2 =="-":
+                        mismatches += 1
+                        stringcounta += cnumber
+                        stringcountb += cnumber2
+                    elif cnumber.upper() == cnumber2.upper():
+                        matches += 1
+                        stringcounta += cnumber.lower()
+                        stringcountb += cnumber2.lower()
+                    else:
+                        mismatches += 1
+                        stringcounta += cnumber.upper()
+                        stringcountb += cnumber2.upper()
+
+                print(f"Matches: {matches} Mismatches: {mismatches}")
+                print(f"String 1: {stringcounta}")
+                print(f"String 2: {stringcountb}")
+            else:
+                print("Invalid option. Please try again")
+            actioninput = input(ACTION).upper()
+        menuinput = input("input:").upper()
+
+    elif menuinput == "H":
+        print(MENU)
+        menuinput = input("input:").upper()
+    elif menuinput == "X":
+        print ("Exiting program...")
+        break
+    else:
+        print("Invalid option. Please try again")
+    menuinput = input("\n:~Enter option ~:").upper()
+print("Exiting program...\nBeware of computational biologist they screw genes and protein!")
+
+# Constant of allowed characters
+
+
+"\n:~Enter option ~:"
+
+"\n:~Input String 1 ~:"
+
+":~Input String 2 ~:"
+
+"Invalid characters in the DNA sequence\n"
+
+
+"Insert index out of range\n"
+
+
+"Insert index out of range\n"
+":~Before what index ~:"
+
+"\n:~Work on which string (1 or 2) ~:"
+
+
+"Delete index out of range\n"
+":~Delete what  ~:"
+"Not an indel"
+
+
+"\nMatches: {} Mismatches: {}"
+"String 1: {}"
+"String 2: {}"
+"Invalid options. Please try again"
+
+
+# Exit message when the user chooses to exit the program
+"Exiting program...\nBeware of computational biologist they screw genes and protein!"

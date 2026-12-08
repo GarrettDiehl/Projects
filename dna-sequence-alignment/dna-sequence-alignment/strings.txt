@@ -1,0 +1,32 @@
+"\n:~Enter option ~:"
+
+"\n:~Input String 1 ~:"
+
+":~Input String 2 ~:"
+
+"Invalid characters in the DNA sequence\n"
+
+
+"Insert index out of range\n"
+
+
+"Insert index out of range\n"
+":~Before what index ~:"
+
+"\n:~Work on which string (1 or 2) ~:"
+
+
+"Delete index out of range\n"
+":~Delete what  ~:"
+"Not an indel"
+
+
+"\nMatches: {} Mismatches: {}"
+"String 1: {}"
+"String 2: {}"
+"Invalid options. Please try again"
+
+
+# Exit message when the user chooses to exit the program
+"Exiting program...\nBeware of computational biologist they screw genes and protein!"
+
