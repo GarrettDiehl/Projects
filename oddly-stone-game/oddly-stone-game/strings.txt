@@ -1,0 +1,41 @@
+# USE THE FOLLOWING IN YOUR INPUT STATEMENTS
+"\n:~Would you like to play? (0=no, 1=yes) ~:"
+"\n:~How many stones would you like to play? ~:"
+"\n:~Choose a pile (1 or 2) ~:"
+"\n:~Choose stones to remove from pile ~:"
+
+# USE THE FOLLOWING IN YOUR PRINT STATEMENTS
+"\nStarting a new game..."
+"The total number of stones must be odd and greater than 1."
+"Pile must be 1 or 2 and non-empty. Please try again."
+"Invalid number of stones. Please try again."
+"Computer wins!"
+"CONGRATULATIONS! Player wins!"
+"\nThanks for playing! See you again soon!"
+
+# THE FOLLOWING SHOULD BE COMBINED INTO THE SAME PRINT STATEMENT
+# Group 1
+"Pile 1:"
+", Pile 2:"
+
+# Group 2
+"\nStones -> human:"
+"; computer:"
+
+# Group 3
+"\nCurrent Score -> human:"
+"; computer:"
+
+# Group 4
+"Start --> Pile 1:"
+", Pile 2:"
+
+# Group 5
+"\nPlayer -> "
+"Remove"
+"stones from pile"
+
+# Group 6
+"\nComputer -> "
+"Remove"
+"stones from pile"

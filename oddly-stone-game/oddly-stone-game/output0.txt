@@ -1,0 +1,64 @@
+*** Welcome to the Oddly Game! ***
+*Let's see if you can beat the odds!*
+
+Oddly is a strategic two-player game that challenges your ability
+to think ahead.
+The game begins with two piles of stones split from an odd total number of stones.
+Players take turns removing stones from the piles.
+The game ends when all stones are removed. The winner? The player who ends up
+with an odd number of stones!
+Good luck, and don't let the computer outsmart you!
+
+:~Would you like to play? (0=no, 1=yes) ~:1
+
+Starting a new game...
+
+:~How many stones would you like to play? ~:8
+The total number of stones must be odd and greater than 1.
+
+:~How many stones would you like to play? ~:1
+The total number of stones must be odd and greater than 1.
+
+:~How many stones would you like to play? ~:5
+Start --> Pile 1: 3 , Pile 2: 2
+
+:~Choose a pile (1 or 2) ~:3
+Pile must be 1 or 2 and non-empty. Please try again.
+
+:~Choose a pile (1 or 2) ~:1
+
+:~Choose stones to remove from pile ~:3
+
+Player -> Remove 3 stones from pile 1
+Pile 1: 0 , Pile 2: 2
+
+Computer -> Remove 1 stones from pile 2
+Pile 1: 0 , Pile 2: 1
+
+:~Choose a pile (1 or 2) ~:4
+Pile must be 1 or 2 and non-empty. Please try again.
+
+:~Choose a pile (1 or 2) ~:1
+Pile must be 1 or 2 and non-empty. Please try again.
+
+:~Choose a pile (1 or 2) ~:2
+
+:~Choose stones to remove from pile ~:5
+Invalid number of stones. Please try again.
+
+:~Choose stones to remove from pile ~:2
+Invalid number of stones. Please try again.
+
+:~Choose stones to remove from pile ~:1
+
+Player -> Remove 1 stones from pile 2
+Pile 1: 0 , Pile 2: 0
+
+Stones -> human: 4 ; computer: 1
+Computer wins!
+
+Current Score -> human: 0 ; computer: 1
+
+:~Would you like to play again? (0=no, 1=yes) ~:0
+
+Thanks for playing! See you again soon!
